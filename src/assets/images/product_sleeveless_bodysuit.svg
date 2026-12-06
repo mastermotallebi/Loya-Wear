@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4EFE9"/>
+  <ellipse cx="200" cy="264" rx="78" ry="10" fill="#E3D9CD" opacity="0.7"/>
+  <!-- Sleeveless Mock-neck Bodysuit -->
+  <path d="M174 44 C188 50 212 50 226 44 L232 62 C226 88 238 112 248 128 L238 192 C238 212 222 238 212 252 H188 C178 238 162 212 162 192 L152 128 C162 112 174 88 168 62 Z" fill="#332B24" stroke="#221C17" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Mock collar -->
+  <path d="M174 44 C188 50 212 50 226 44 L224 58 C210 63 190 63 176 58 Z" fill="#463C33" stroke="#221C17" stroke-width="1.8"/>
+  <!-- Subtle sculpt contour seams -->
+  <path d="M172 72 Q178 135 170 192" stroke="#5A4D41" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M228 72 Q222 135 230 192" stroke="#5A4D41" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Snap closure detail -->
+  <circle cx="195" cy="245" r="2.2" fill="#C9B8A6"/>
+  <circle cx="205" cy="245" r="2.2" fill="#C9B8A6"/>
+</svg>

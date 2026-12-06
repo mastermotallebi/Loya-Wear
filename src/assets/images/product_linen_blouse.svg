@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4EFE9"/>
+  <ellipse cx="200" cy="256" rx="110" ry="12" fill="#E3D9CD" opacity="0.7"/>
+  <!-- Linen Everyday Blouse -->
+  <path d="M162 48 L200 66 L238 48 L278 66 L306 184 L276 192 L262 114 L262 222 C262 232 232 238 200 238 C168 238 138 232 138 222 L138 114 L124 192 L94 184 L122 66 Z" fill="#F7F3ED" stroke="#6E5A49" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Soft V-collar & lapel -->
+  <path d="M162 48 L152 72 L198 110 L200 66 Z" fill="#EFE7DC" stroke="#6E5A49" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M238 48 L248 72 L202 110 L200 66 Z" fill="#EFE7DC" stroke="#6E5A49" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Placket & subtle buttons -->
+  <line x1="200" y1="108" x2="200" y2="236" stroke="#6E5A49" stroke-width="1.8"/>
+  <circle cx="200" cy="128" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="154" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="180" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="206" r="3" fill="#7C5D43"/>
+  <!-- Rolled sleeve cuffs -->
+  <rect x="92" y="176" width="32" height="14" rx="4" transform="rotate(14 92 176)" fill="#EAE0D5" stroke="#6E5A49" stroke-width="1.8"/>
+  <rect x="275" y="184" width="32" height="14" rx="4" transform="rotate(-14 275 184)" fill="#EAE0D5" stroke="#6E5A49" stroke-width="1.8"/>
+</svg>

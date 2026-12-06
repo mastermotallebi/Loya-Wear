@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4EFE9"/>
+  <ellipse cx="200" cy="252" rx="112" ry="12" fill="#E3D9CD" opacity="0.7"/>
+  <!-- Boxy Casual T-shirt -->
+  <path d="M150 56 C172 72 228 72 250 56 L296 78 L314 134 L274 148 L266 120 L266 226 C266 232 261 236 255 236 L145 236 C139 236 134 232 134 226 L134 120 L126 148 L86 134 L104 78 Z" fill="#EAE0D5" stroke="#7C5D43" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Crew neck rib -->
+  <path d="M150 56 C172 78 228 78 250 56 C242 48 158 48 150 56 Z" fill="#DDD0C2" stroke="#7C5D43" stroke-width="2"/>
+  <path d="M158 60 C176 74 224 74 242 60" stroke="#7C5D43" stroke-width="1.5" opacity="0.6"/>
+  <!-- Minimalist chest pocket & Loya subtle emblem -->
+  <path d="M218 106 H248 V134 C248 138 240 144 233 144 C226 144 218 138 218 134 Z" fill="#E2D5C7" stroke="#7C5D43" stroke-width="1.8"/>
+  <line x1="218" y1="112" x2="248" y2="112" stroke="#7C5D43" stroke-width="1.2" opacity="0.6"/>
+  <!-- Sleeve & bottom hems -->
+  <line x1="91" y1="127" x2="125" y2="140" stroke="#7C5D43" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="309" y1="127" x2="275" y2="140" stroke="#7C5D43" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="136" y1="224" x2="264" y2="224" stroke="#7C5D43" stroke-width="1.5" stroke-dasharray="3 3"/>
+</svg>

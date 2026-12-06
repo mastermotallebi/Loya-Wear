@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4EFE9"/>
+  <ellipse cx="200" cy="242" rx="108" ry="12" fill="#E3D9CD" opacity="0.7"/>
+  <!-- Sporty Zip Crop Top -->
+  <path d="M138 66 L168 56 C182 64 218 64 232 56 L262 66 L296 108 L266 130 L252 110 L252 198 C252 204 247 208 241 208 L159 208 C153 208 148 204 148 198 L148 110 L134 130 L104 108 Z" fill="#5D6B58" stroke="#455041" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Raglan sporty seam lines -->
+  <path d="M168 56 L148 110 M232 56 L252 110" stroke="#7A8A74" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <!-- High collar & half zip -->
+  <path d="M168 56 C182 66 218 66 232 56 L226 42 C210 47 190 47 174 42 Z" fill="#4E5B49" stroke="#455041" stroke-width="2"/>
+  <line x1="200" y1="46" x2="200" y2="124" stroke="#EDE3D8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="196" y="118" width="8" height="12" rx="3" fill="#EDE3D8" stroke="#455041" stroke-width="1.5"/>
+  <!-- Ribbed hem band -->
+  <rect x="148" y="190" width="104" height="18" rx="4" fill="#4E5B49" stroke="#455041" stroke-width="2"/>
+  <path d="M162 193 V205 M176 193 V205 M190 193 V205 M204 193 V205 M218 193 V205 M232 193 V205" stroke="#6E7E68" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
